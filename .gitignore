@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# --- Jupyter Notebooks ---
+*.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+
+# --- Build / Distribution ---
+build/
+dist/
+*.egg-info/
+
+# --- Misc ---
+*.sqlite
+*.db
+.env.local
